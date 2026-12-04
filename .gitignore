@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Application data
+*.db
+*.sqlite
+*.sqlite3
+data/*.db
+reports/*
+
+# Keep reports folder placeholder
+!reports/.gitkeep
+
+# Streamlit and editor files
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+data/
+*.db
+*.sqlite
+*.sqlite3
